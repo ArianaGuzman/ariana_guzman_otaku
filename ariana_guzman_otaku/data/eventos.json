@@ -1,0 +1,531 @@
+{
+  "categorias": [
+    {
+      "nombre": "Convenciones",
+      "subcategorias": [
+        {
+          "nombre": "Anime y cosplay",
+          "eventos": [
+            {
+              "id": "anime-fest",
+              "titulo": "Anime Fest La Paz",
+              "fecha": "2027-04-17",
+              "hora": "14:00",
+              "ciudad": "La Paz",
+              "lugar": "Sede por definir",
+              "precioBs": 25,
+              "descripcion": "Una jornada de anime, manga y cosplay con concursos y stands.",
+              "cupos": 65,
+              "organizador": "Numero: +591 xxxxxxxxxxx correo: ejemplo@gmail.com",
+              "entradas": "",
+              "direccion": "",
+              "cronograma": [
+                {
+                  "hora": "14:00",
+                  "actividad": "Ingreso y bienvenida"
+                },
+                {
+                  "hora": "15:00",
+                  "actividad": "Anime y cosplay"
+                }
+              ],
+              "normas": [
+                "Respeta a participantes y expositores.",
+                "Sigue las indicaciones del equipo organizador."
+              ],
+              "demo": true,
+              "zona": "Por definir"
+            },
+            {
+              "id": "encuentro-2",
+              "titulo": "Expo Anime Zona Sur",
+              "fecha": "2027-05-01",
+              "hora": "15:00",
+              "ciudad": "La Paz",
+              "lugar": "Sede por definir",
+              "precioBs": 45,
+              "descripcion": "Encuentro de muestra dedicado a anime y cosplay.",
+              "palabrasClave": "anime invitados cosplay",
+              "cupos": 75,
+              "organizador": "Numero: +591 xxxxxxxxxxx correo: ejemplo@gmail.com",
+              "entradas": "",
+              "direccion": "",
+              "cronograma": [
+                {
+                  "hora": "15:00",
+                  "actividad": "Ingreso y bienvenida"
+                },
+                {
+                  "hora": "16:00",
+                  "actividad": "Anime y cosplay"
+                }
+              ],
+              "normas": [
+                "Respeta a participantes y expositores.",
+                "Sigue las indicaciones del equipo organizador."
+              ],
+              "demo": true,
+              "zona": "Por definir"
+            },
+            {
+              "id": "encuentro-anterior",
+              "titulo": "Encuentro Otaku de Noviembre",
+              "fecha": "2026-11-14",
+              "hora": "14:00",
+              "ciudad": "La Paz",
+              "lugar": "Sede de muestra",
+              "precioBs": 0,
+              "descripcion": "Evento de ejemplo para consultar el historial.",
+              "demo": true,
+              "zona": "Por definir"
+            }
+          ]
+        },
+        {
+          "nombre": "Manga",
+          "eventos": [
+            {
+              "id": "encuentro-1",
+              "titulo": "Encuentro Manga Andino",
+              "fecha": "2027-04-24",
+              "hora": "15:00",
+              "ciudad": "La Paz",
+              "lugar": "Sede por definir",
+              "precioBs": 40,
+              "descripcion": "Encuentro de muestra dedicado a manga.",
+              "palabrasClave": "manga ilustración autores",
+              "cupos": 65,
+              "organizador": "Numero: +591 xxxxxxxxxxx correo: ejemplo@gmail.com",
+              "entradas": "",
+              "direccion": "",
+              "cronograma": [
+                {
+                  "hora": "15:00",
+                  "actividad": "Ingreso y bienvenida"
+                },
+                {
+                  "hora": "16:00",
+                  "actividad": "Manga"
+                }
+              ],
+              "normas": [
+                "Respeta a participantes y expositores.",
+                "Sigue las indicaciones del equipo organizador."
+              ],
+              "demo": true,
+              "zona": "Por definir"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Ferias",
+      "subcategorias": [
+        {
+          "nombre": "Friki",
+          "eventos": [
+            {
+              "id": "feria-friki",
+              "titulo": "Feria Friki",
+              "fecha": "2027-05-08",
+              "hora": "11:00",
+              "ciudad": "El Alto",
+              "lugar": "Sede por definir",
+              "precioBs": 0,
+              "descripcion": "Una feria de ilustración, gastronomía y coleccionables.",
+              "cupos": 65,
+              "organizador": "Numero: +591 xxxxxxxxxxx correo: ejemplo@gmail.com",
+              "entradas": "",
+              "direccion": "",
+              "cronograma": [
+                {
+                  "hora": "11:00",
+                  "actividad": "Ingreso y bienvenida"
+                },
+                {
+                  "hora": "12:00",
+                  "actividad": "Friki"
+                }
+              ],
+              "normas": [
+                "Respeta a participantes y expositores.",
+                "Sigue las indicaciones del equipo organizador."
+              ],
+              "preventa": {
+                "cierre": "2027-05-05",
+                "texto": "Consulta las condiciones con la organización."
+              },
+              "demo": true,
+              "zona": "El Alto"
+            },
+            {
+              "id": "encuentro-4",
+              "titulo": "Mercado Geek El Alto",
+              "fecha": "2027-05-15",
+              "hora": "15:00",
+              "ciudad": "El Alto",
+              "lugar": "Sede por definir",
+              "precioBs": 0,
+              "descripcion": "Encuentro de muestra dedicado a friki.",
+              "palabrasClave": "figuras coleccionables diseño",
+              "cupos": 75,
+              "organizador": "Numero: +591 xxxxxxxxxxx correo: ejemplo@gmail.com",
+              "entradas": "",
+              "direccion": "",
+              "cronograma": [
+                {
+                  "hora": "15:00",
+                  "actividad": "Ingreso y bienvenida"
+                },
+                {
+                  "hora": "16:00",
+                  "actividad": "Friki"
+                }
+              ],
+              "normas": [
+                "Respeta a participantes y expositores.",
+                "Sigue las indicaciones del equipo organizador."
+              ],
+              "demo": true,
+              "zona": "El Alto"
+            }
+          ]
+        },
+        {
+          "nombre": "Ilustración",
+          "eventos": [
+            {
+              "id": "encuentro-3",
+              "titulo": "Feria de Arte y Anime",
+              "fecha": "2027-05-08",
+              "hora": "15:00",
+              "ciudad": "La Paz",
+              "lugar": "Sede por definir",
+              "precioBs": 25,
+              "descripcion": "Encuentro de muestra dedicado a ilustración.",
+              "palabrasClave": "ilustración fanzines manga",
+              "cupos": 65,
+              "organizador": "Numero: +591 xxxxxxxxxxx correo: ejemplo@gmail.com",
+              "entradas": "",
+              "direccion": "",
+              "cronograma": [
+                {
+                  "hora": "15:00",
+                  "actividad": "Ingreso y bienvenida"
+                },
+                {
+                  "hora": "16:00",
+                  "actividad": "Ilustración"
+                }
+              ],
+              "normas": [
+                "Respeta a participantes y expositores.",
+                "Sigue las indicaciones del equipo organizador."
+              ],
+              "demo": true,
+              "zona": "Por definir"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Torneos",
+      "subcategorias": [
+        {
+          "nombre": "Videojuegos",
+          "eventos": [
+            {
+              "id": "torneo-gamer",
+              "titulo": "Torneo Gamer",
+              "fecha": "2027-05-22",
+              "hora": "15:00",
+              "ciudad": "La Paz",
+              "lugar": "Sede por definir",
+              "precioBs": 30,
+              "descripcion": "Una jornada de videojuegos y encuentros para la comunidad gamer.",
+              "cupos": 65,
+              "organizador": "Numero: +591 xxxxxxxxxxx correo: ejemplo@gmail.com",
+              "entradas": "",
+              "direccion": "",
+              "cronograma": [
+                {
+                  "hora": "15:00",
+                  "actividad": "Ingreso y bienvenida"
+                },
+                {
+                  "hora": "16:00",
+                  "actividad": "Videojuegos"
+                }
+              ],
+              "normas": [
+                "Respeta a participantes y expositores.",
+                "Sigue las indicaciones del equipo organizador."
+              ],
+              "demo": true,
+              "zona": "Por definir"
+            },
+            {
+              "id": "encuentro-5",
+              "titulo": "Copa Arcade La Paz",
+              "fecha": "2027-05-22",
+              "hora": "15:00",
+              "ciudad": "La Paz",
+              "lugar": "Sede por definir",
+              "precioBs": 35,
+              "descripcion": "Encuentro de muestra dedicado a videojuegos.",
+              "palabrasClave": "arcade videojuegos competencia",
+              "cupos": 75,
+              "organizador": "Numero: +591 xxxxxxxxxxx correo: ejemplo@gmail.com",
+              "entradas": "",
+              "direccion": "",
+              "cronograma": [
+                {
+                  "hora": "15:00",
+                  "actividad": "Ingreso y bienvenida"
+                },
+                {
+                  "hora": "16:00",
+                  "actividad": "Videojuegos"
+                }
+              ],
+              "normas": [
+                "Respeta a participantes y expositores.",
+                "Sigue las indicaciones del equipo organizador."
+              ],
+              "demo": true,
+              "zona": "Por definir"
+            }
+          ]
+        },
+        {
+          "nombre": "Juegos de mesa",
+          "eventos": [
+            {
+              "id": "encuentro-6",
+              "titulo": "Duelo de Cartas",
+              "fecha": "2027-05-29",
+              "hora": "15:00",
+              "ciudad": "El Alto",
+              "lugar": "Sede por definir",
+              "precioBs": 20,
+              "descripcion": "Encuentro de muestra dedicado a juegos de mesa.",
+              "palabrasClave": "cartas estrategia torneos",
+              "cupos": 65,
+              "organizador": "Numero: +591 xxxxxxxxxxx correo: ejemplo@gmail.com",
+              "entradas": "",
+              "direccion": "",
+              "cronograma": [
+                {
+                  "hora": "15:00",
+                  "actividad": "Ingreso y bienvenida"
+                },
+                {
+                  "hora": "16:00",
+                  "actividad": "Juegos de mesa"
+                }
+              ],
+              "normas": [
+                "Respeta a participantes y expositores.",
+                "Sigue las indicaciones del equipo organizador."
+              ],
+              "demo": true,
+              "zona": "El Alto"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Concursos",
+      "subcategorias": [
+        {
+          "nombre": "Cosplay",
+          "eventos": [
+            {
+              "id": "encuentro-7",
+              "titulo": "Cosplay en Dúo",
+              "fecha": "2027-06-05",
+              "hora": "15:00",
+              "ciudad": "La Paz",
+              "lugar": "Sede por definir",
+              "precioBs": 25,
+              "descripcion": "Encuentro de muestra dedicado a cosplay.",
+              "palabrasClave": "cosplay dúo pasarela",
+              "cupos": 65,
+              "organizador": "Numero: +591 xxxxxxxxxxx correo: ejemplo@gmail.com",
+              "entradas": "",
+              "direccion": "",
+              "cronograma": [
+                {
+                  "hora": "15:00",
+                  "actividad": "Ingreso y bienvenida"
+                },
+                {
+                  "hora": "16:00",
+                  "actividad": "Cosplay"
+                }
+              ],
+              "normas": [
+                "Respeta a participantes y expositores.",
+                "Sigue las indicaciones del equipo organizador."
+              ],
+              "demo": true,
+              "zona": "Por definir"
+            }
+          ]
+        },
+        {
+          "nombre": "Baile",
+          "eventos": [
+            {
+              "id": "encuentro-8",
+              "titulo": "Batalla K-pop",
+              "fecha": "2027-06-12",
+              "hora": "15:00",
+              "ciudad": "El Alto",
+              "lugar": "Sede por definir",
+              "precioBs": 30,
+              "descripcion": "Encuentro de muestra dedicado a baile.",
+              "palabrasClave": "baile k-pop concursos",
+              "cupos": 65,
+              "organizador": "Numero: +591 xxxxxxxxxxx correo: ejemplo@gmail.com",
+              "entradas": "",
+              "direccion": "",
+              "cronograma": [
+                {
+                  "hora": "15:00",
+                  "actividad": "Ingreso y bienvenida"
+                },
+                {
+                  "hora": "16:00",
+                  "actividad": "Baile"
+                }
+              ],
+              "normas": [
+                "Respeta a participantes y expositores.",
+                "Sigue las indicaciones del equipo organizador."
+              ],
+              "demo": true,
+              "zona": "El Alto"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Otros proyectos",
+      "subcategorias": [
+        {
+          "nombre": "Proyecciones",
+          "eventos": [
+            {
+              "id": "encuentro-9",
+              "titulo": "Noche de Animación",
+              "fecha": "2027-06-19",
+              "hora": "15:00",
+              "ciudad": "La Paz",
+              "lugar": "Sede por definir",
+              "precioBs": 15,
+              "descripcion": "Encuentro de muestra dedicado a proyecciones.",
+              "palabrasClave": "cine proyección anime",
+              "cupos": 65,
+              "organizador": "Numero: +591 xxxxxxxxxxx correo: ejemplo@gmail.com",
+              "entradas": "",
+              "direccion": "",
+              "cronograma": [
+                {
+                  "hora": "15:00",
+                  "actividad": "Ingreso y bienvenida"
+                },
+                {
+                  "hora": "16:00",
+                  "actividad": "Proyecciones"
+                }
+              ],
+              "normas": [
+                "Respeta a participantes y expositores.",
+                "Sigue las indicaciones del equipo organizador."
+              ],
+              "demo": true,
+              "zona": "Por definir"
+            }
+          ]
+        },
+        {
+          "nombre": "Música",
+          "eventos": [
+            {
+              "id": "encuentro-10",
+              "titulo": "Anime en Concierto",
+              "fecha": "2027-06-26",
+              "hora": "15:00",
+              "ciudad": "Cochabamba",
+              "lugar": "Sede por definir",
+              "precioBs": 80,
+              "descripcion": "Encuentro de muestra dedicado a música.",
+              "palabrasClave": "música bandas anime",
+              "cupos": 65,
+              "organizador": "Numero: +591 xxxxxxxxxxx correo: ejemplo@gmail.com",
+              "entradas": "",
+              "direccion": "",
+              "cronograma": [
+                {
+                  "hora": "15:00",
+                  "actividad": "Ingreso y bienvenida"
+                },
+                {
+                  "hora": "16:00",
+                  "actividad": "Música"
+                }
+              ],
+              "normas": [
+                "Respeta a participantes y expositores.",
+                "Sigue las indicaciones del equipo organizador."
+              ],
+              "demo": true,
+              "zona": "Por definir"
+            }
+          ]
+        },
+        {
+          "nombre": "Talleres",
+          "eventos": [
+            {
+              "id": "encuentro-11",
+              "titulo": "Taller de Dibujo Manga",
+              "fecha": "2027-07-03",
+              "hora": "15:00",
+              "ciudad": "La Paz",
+              "lugar": "Sede por definir",
+              "precioBs": 50,
+              "descripcion": "Encuentro de muestra dedicado a talleres.",
+              "palabrasClave": "taller manga dibujo",
+              "cupos": 65,
+              "organizador": "Numero: +591 xxxxxxxxxxx correo: ejemplo@gmail.com",
+              "entradas": "",
+              "direccion": "",
+              "cronograma": [
+                {
+                  "hora": "15:00",
+                  "actividad": "Ingreso y bienvenida"
+                },
+                {
+                  "hora": "16:00",
+                  "actividad": "Talleres"
+                }
+              ],
+              "normas": [
+                "Respeta a participantes y expositores.",
+                "Sigue las indicaciones del equipo organizador."
+              ],
+              "demo": true,
+              "zona": "Por definir"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

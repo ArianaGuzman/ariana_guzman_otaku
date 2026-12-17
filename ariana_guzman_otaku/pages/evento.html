@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Detalle | OtakuMedia Bolivia</title>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo+Black&amp;family=DM+Sans:wght@400;500;600;700&amp;display=swap">
+    <link rel="stylesheet" href="../assets/css/estilos.css">
+    <script src="../assets/js/comun.js" defer></script>
+    <script src="../assets/js/evento.js" defer></script>
+</head>
+<body class="evento">
+    <header class="cabecera">
+        <a class="marca" href="../index.html">Otaku<span>Media</span> Bolivia</a>
+        <nav>
+            <a href="../index.html">Inicio</a>
+            <a href="explorar.html">Explorar</a>
+            <a href="eventos.html" aria-current="page">Eventos</a>
+            <a href="agenda.html">Agenda</a>
+            <a href="perfil.html" class="enlace-perfil">Mi perfil</a>
+        </nav>
+    </header>
+    <main>
+        <p id="estado" role="status">Cargando evento…</p>
+        <article id="detalle-evento" class="detalle" hidden>
+            <div>
+                <div class="espacio-imagen foto-detalle"></div>
+                <p id="categoria" class="etiqueta"></p>
+                <h1 id="titulo"></h1>
+                <time id="fecha-hora"></time>
+                <p id="aviso-demo" hidden>Evento de demostración</p>
+                <div class="pestanas acciones">
+                    <button class="pestana activo" value="informacion">Información general</button>
+                    <button class="pestana secundario" value="cronograma">Cronograma</button>
+                    <button class="pestana secundario" value="reglas">Normas</button>
+                    <button class="pestana secundario" value="galeria">Galería de fotos</button>
+                </div>
+                <section id="informacion" class="panel">
+                    <h2>Sobre el evento</h2>
+                    <p id="descripcion"></p>
+                    <h2>Ubicación y mapa</h2>
+                    <p id="ubicacion"></p>
+                </section>
+                <section id="cronograma" class="panel" hidden>
+                    <h2>Cronograma</h2>
+                    <ul id="programa"></ul>
+                </section>
+                <section id="reglas" class="panel" hidden>
+                    <h2>Normas</h2>
+                    <ul id="normas"></ul>
+                </section>
+                <section id="galeria" class="panel" hidden>
+                    <h2>Galería de fotos</h2>
+                    <p>Todavía no hay fotos.</p>
+                </section>
+            </div>
+            <aside>
+                <section class="panel entrada">
+                    <h2>Entrada y asistencia</h2>
+                    <p id="entrada" class="precio"></p>
+                    <button id="confirmar" type="button">Confirmar asistencia</button>
+                    <button id="guardar" class="oscuro" type="button">Guardar en mi agenda</button>
+                    <button id="compartir" class="secundario" type="button">Compartir evento</button>
+                </section>
+                <section class="panel">
+                    <h2>Organizador</h2>
+                    <p id="organizador"></p>
+                </section>
+            </aside>
+        </article>
+    </main>
+</body>
+</html>
