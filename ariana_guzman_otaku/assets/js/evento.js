@@ -45,6 +45,19 @@ async function cargarDetalle() {
     }
 
 
+    if (evento.imagen) {
+        document.querySelector(".foto-detalle").innerHTML = `<img src="../assets/img/${evento.imagen}" alt="">`;
+    }
+
+    const fotos = document.querySelector("#fotos");
+    for (const foto of evento.galeria) {
+        if (foto) {
+            fotos.innerHTML += `<div class="espacio-imagen"><img src="../assets/img/${foto}" alt="Foto de ${evento.titulo}"></div>`;
+        } else {
+            fotos.innerHTML += '<div class="espacio-imagen vacio"></div>';
+        }
+    }
+
     const botonGuardar = document.querySelector("#guardar");
     const botonConfirmar = document.querySelector("#confirmar");
 
@@ -94,6 +107,10 @@ async function cargarDetalle() {
 
     const pestanas = document.querySelectorAll(".pestana");
     for (const boton of pestanas) {
+        if (window.location.href.includes("&galeria=1")) {
+            boton.className = boton.value === "galeria" ? "pestana activo" : "pestana secundario";
+            document.querySelector("#" + boton.value).hidden = boton.value !== "galeria";
+        }
         boton.addEventListener("click", () => {
             for (const otra of pestanas) {
                 otra.className = otra === boton ? "pestana activo" : "pestana secundario";

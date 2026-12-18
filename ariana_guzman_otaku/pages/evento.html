@@ -28,7 +28,7 @@
                 <p id="categoria" class="etiqueta"></p>
                 <h1 id="titulo"></h1>
                 <time id="fecha-hora"></time>
-                <p id="aviso-demo" hidden>Evento de demostración</p>
+                <p id="aviso-demo" hidden>Evento de demostración · Fotos ilustrativas</p>
                 <div class="pestanas acciones">
                     <button class="pestana activo" value="informacion">Información general</button>
                     <button class="pestana secundario" value="cronograma">Cronograma</button>
@@ -51,7 +51,11 @@
                 </section>
                 <section id="galeria" class="panel" hidden>
                     <h2>Galería de fotos</h2>
-                    <p>Todavía no hay fotos.</p>
+                    <div id="fotos" class="categorias-inicio"></div>
+                    <div class="acciones">
+                        <button id="agregar-fotos" type="button" disabled style="opacity: 1">Agregar fotos</button>
+                        <button id="compartir-fotos" class="secundario" type="button" disabled style="opacity: 1">Compartir</button>
+                    </div>
                 </section>
             </div>
             <aside>

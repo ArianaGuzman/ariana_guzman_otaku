@@ -12,7 +12,7 @@
               "fecha": "2027-04-17",
               "hora": "14:00",
               "ciudad": "La Paz",
-              "lugar": "Sede por definir",
+              "lugar": "El Prado",
               "precioBs": 25,
               "descripcion": "Una jornada de anime, manga y cosplay con concursos y stands.",
               "cupos": 65,
@@ -34,7 +34,13 @@
                 "Sigue las indicaciones del equipo organizador."
               ],
               "demo": true,
-              "zona": "Por definir"
+              "zona": "El Prado",
+              "imagen": "bolivia-14.jpg",
+              "galeria": [
+                "bolivia-18.jpg",
+                "bolivia-33.jpg",
+                "bolivia-7.jpg"
+              ]
             },
             {
               "id": "encuentro-2",
@@ -42,7 +48,7 @@
               "fecha": "2027-05-01",
               "hora": "15:00",
               "ciudad": "La Paz",
-              "lugar": "Sede por definir",
+              "lugar": "Costanera",
               "precioBs": 45,
               "descripcion": "Encuentro de muestra dedicado a anime y cosplay.",
               "palabrasClave": "anime invitados cosplay",
@@ -65,7 +71,13 @@
                 "Sigue las indicaciones del equipo organizador."
               ],
               "demo": true,
-              "zona": "Por definir"
+              "zona": "Costanera",
+              "imagen": "referencia-113.jpg",
+              "galeria": [
+                "referencia-111.jpg",
+                "bolivia-36.jpg",
+                "referencia-112.jpg"
+              ]
             },
             {
               "id": "encuentro-anterior",
@@ -77,7 +89,13 @@
               "precioBs": 0,
               "descripcion": "Evento de ejemplo para consultar el historial.",
               "demo": true,
-              "zona": "Por definir"
+              "zona": "Centro",
+              "imagen": "bolivia-81.jpg",
+              "galeria": [
+                "bolivia-74.jpg",
+                "bolivia-77.jpg",
+                "bolivia-79.jpg"
+              ]
             }
           ]
         },
@@ -90,7 +108,7 @@
               "fecha": "2027-04-24",
               "hora": "15:00",
               "ciudad": "La Paz",
-              "lugar": "Sede por definir",
+              "lugar": "Miraflores",
               "precioBs": 40,
               "descripcion": "Encuentro de muestra dedicado a manga.",
               "palabrasClave": "manga ilustración autores",
@@ -113,7 +131,13 @@
                 "Sigue las indicaciones del equipo organizador."
               ],
               "demo": true,
-              "zona": "Por definir"
+              "zona": "Miraflores",
+              "imagen": "referencia-13.jpg",
+              "galeria": [
+                "referencia-15.jpg",
+                "referencia-17.jpg",
+                "referencia-20.jpg"
+              ]
             }
           ]
         }
@@ -131,7 +155,7 @@
               "fecha": "2027-05-08",
               "hora": "11:00",
               "ciudad": "El Alto",
-              "lugar": "Sede por definir",
+              "lugar": "Ciudad Satélite",
               "precioBs": 0,
               "descripcion": "Una feria de ilustración, gastronomía y coleccionables.",
               "cupos": 65,
@@ -157,7 +181,13 @@
                 "texto": "Consulta las condiciones con la organización."
               },
               "demo": true,
-              "zona": "El Alto"
+              "zona": "Ciudad Satélite",
+              "imagen": "referencia-114.jpg",
+              "galeria": [
+                "referencia-111.jpg",
+                "bolivia-75.jpg",
+                "referencia-51.jpg"
+              ]
             },
             {
               "id": "encuentro-4",
@@ -165,7 +195,7 @@
               "fecha": "2027-05-15",
               "hora": "15:00",
               "ciudad": "El Alto",
-              "lugar": "Sede por definir",
+              "lugar": "Villa Dolores",
               "precioBs": 0,
               "descripcion": "Encuentro de muestra dedicado a friki.",
               "palabrasClave": "figuras coleccionables diseño",
@@ -188,7 +218,13 @@
                 "Sigue las indicaciones del equipo organizador."
               ],
               "demo": true,
-              "zona": "El Alto"
+              "zona": "Villa Dolores",
+              "imagen": "referencia-17.jpg",
+              "galeria": [
+                "referencia-114.jpg",
+                "referencia-13.jpg",
+                "referencia-60.jpg"
+              ]
             }
           ]
         },
@@ -201,7 +237,7 @@
               "fecha": "2027-05-08",
               "hora": "15:00",
               "ciudad": "La Paz",
-              "lugar": "Sede por definir",
+              "lugar": "Sopocachi",
               "precioBs": 25,
               "descripcion": "Encuentro de muestra dedicado a ilustración.",
               "palabrasClave": "ilustración fanzines manga",
@@ -224,7 +260,13 @@
                 "Sigue las indicaciones del equipo organizador."
               ],
               "demo": true,
-              "zona": "Por definir"
+              "zona": "Sopocachi",
+              "imagen": "referencia-111.jpg",
+              "galeria": [
+                "referencia-20.jpg",
+                "referencia-114.jpg",
+                "referencia-129.jpg"
+              ]
             }
           ]
         }
@@ -242,7 +284,7 @@
               "fecha": "2027-05-22",
               "hora": "15:00",
               "ciudad": "La Paz",
-              "lugar": "Sede por definir",
+              "lugar": "Centro",
               "precioBs": 30,
               "descripcion": "Una jornada de videojuegos y encuentros para la comunidad gamer.",
               "cupos": 65,
@@ -264,7 +306,13 @@
                 "Sigue las indicaciones del equipo organizador."
               ],
               "demo": true,
-              "zona": "Por definir"
+              "zona": "Centro",
+              "imagen": "bolivia-20.jpg",
+              "galeria": [
+                "referencia-65.jpg",
+                "referencia-60.jpg",
+                "bolivia-43.jpg"
+              ]
             },
             {
               "id": "encuentro-5",
@@ -272,7 +320,7 @@
               "fecha": "2027-05-22",
               "hora": "15:00",
               "ciudad": "La Paz",
-              "lugar": "Sede por definir",
+              "lugar": "Miraflores",
               "precioBs": 35,
               "descripcion": "Encuentro de muestra dedicado a videojuegos.",
               "palabrasClave": "arcade videojuegos competencia",
@@ -295,7 +343,13 @@
                 "Sigue las indicaciones del equipo organizador."
               ],
               "demo": true,
-              "zona": "Por definir"
+              "zona": "Miraflores",
+              "imagen": "referencia-65.jpg",
+              "galeria": [
+                "referencia-60.jpg",
+                "bolivia-20.jpg",
+                "referencia-62.jpg"
+              ]
             }
           ]
         },
@@ -308,7 +362,7 @@
               "fecha": "2027-05-29",
               "hora": "15:00",
               "ciudad": "El Alto",
-              "lugar": "Sede por definir",
+              "lugar": "Villa Adela",
               "precioBs": 20,
               "descripcion": "Encuentro de muestra dedicado a juegos de mesa.",
               "palabrasClave": "cartas estrategia torneos",
@@ -331,7 +385,13 @@
                 "Sigue las indicaciones del equipo organizador."
               ],
               "demo": true,
-              "zona": "El Alto"
+              "zona": "Villa Adela",
+              "imagen": "referencia-50.jpg",
+              "galeria": [
+                "referencia-51.jpg",
+                "referencia-17.jpg",
+                "referencia-114.jpg"
+              ]
             }
           ]
         }
@@ -349,7 +409,7 @@
               "fecha": "2027-06-05",
               "hora": "15:00",
               "ciudad": "La Paz",
-              "lugar": "Sede por definir",
+              "lugar": "El Prado",
               "precioBs": 25,
               "descripcion": "Encuentro de muestra dedicado a cosplay.",
               "palabrasClave": "cosplay dúo pasarela",
@@ -372,7 +432,13 @@
                 "Sigue las indicaciones del equipo organizador."
               ],
               "demo": true,
-              "zona": "Por definir"
+              "zona": "El Prado",
+              "imagen": "bolivia-30.jpg",
+              "galeria": [
+                "bolivia-43.jpg",
+                "bolivia-19.jpg",
+                "bolivia-36.jpg"
+              ]
             }
           ]
         },
@@ -385,7 +451,7 @@
               "fecha": "2027-06-12",
               "hora": "15:00",
               "ciudad": "El Alto",
-              "lugar": "Sede por definir",
+              "lugar": "Ciudad Satélite",
               "precioBs": 30,
               "descripcion": "Encuentro de muestra dedicado a baile.",
               "palabrasClave": "baile k-pop concursos",
@@ -408,7 +474,13 @@
                 "Sigue las indicaciones del equipo organizador."
               ],
               "demo": true,
-              "zona": "El Alto"
+              "zona": "Ciudad Satélite",
+              "imagen": "referencia-81.jpg",
+              "galeria": [
+                "referencia-82.jpg",
+                "referencia-40.jpg",
+                "bolivia-7.jpg"
+              ]
             }
           ]
         }
@@ -426,7 +498,7 @@
               "fecha": "2027-06-19",
               "hora": "15:00",
               "ciudad": "La Paz",
-              "lugar": "Sede por definir",
+              "lugar": "Calacoto",
               "precioBs": 15,
               "descripcion": "Encuentro de muestra dedicado a proyecciones.",
               "palabrasClave": "cine proyección anime",
@@ -449,7 +521,13 @@
                 "Sigue las indicaciones del equipo organizador."
               ],
               "demo": true,
-              "zona": "Por definir"
+              "zona": "Calacoto",
+              "imagen": "referencia-30.jpg",
+              "galeria": [
+                "referencia-113.jpg",
+                "referencia-72.jpg",
+                "bolivia-7.jpg"
+              ]
             }
           ]
         },
@@ -462,7 +540,7 @@
               "fecha": "2027-06-26",
               "hora": "15:00",
               "ciudad": "Cochabamba",
-              "lugar": "Sede por definir",
+              "lugar": "Cala Cala",
               "precioBs": 80,
               "descripcion": "Encuentro de muestra dedicado a música.",
               "palabrasClave": "música bandas anime",
@@ -485,7 +563,13 @@
                 "Sigue las indicaciones del equipo organizador."
               ],
               "demo": true,
-              "zona": "Por definir"
+              "zona": "Cala Cala",
+              "imagen": "bolivia-7.jpg",
+              "galeria": [
+                "referencia-40.jpg",
+                "referencia-82.jpg",
+                "referencia-81.jpg"
+              ]
             }
           ]
         },
@@ -498,7 +582,7 @@
               "fecha": "2027-07-03",
               "hora": "15:00",
               "ciudad": "La Paz",
-              "lugar": "Sede por definir",
+              "lugar": "Sopocachi",
               "precioBs": 50,
               "descripcion": "Encuentro de muestra dedicado a talleres.",
               "palabrasClave": "taller manga dibujo",
@@ -521,7 +605,126 @@
                 "Sigue las indicaciones del equipo organizador."
               ],
               "demo": true,
-              "zona": "Por definir"
+              "zona": "Sopocachi",
+              "imagen": "referencia-20.jpg",
+              "galeria": [
+                "referencia-129.jpg",
+                "referencia-15.jpg",
+                "referencia-13.jpg"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Cosplay",
+      "subcategorias": [
+        {
+          "nombre": "Pasarela",
+          "eventos": [
+            {
+              "id": "cosplay-pasarela",
+              "titulo": "Pasarela Cosplay para Principiantes",
+              "fecha": "2027-05-15",
+              "hora": "14:00",
+              "ciudad": "La Paz",
+              "lugar": "Miraflores",
+              "precioBs": 15,
+              "descripcion": "Una pasarela para quienes presentan su primer cosplay.",
+              "cronograma": [
+                {
+                  "hora": "14:00",
+                  "actividad": "Ingreso y bienvenida"
+                },
+                {
+                  "hora": "14:30",
+                  "actividad": "Presentación individual en pasarela"
+                }
+              ],
+              "normas": [
+                "Prepara una pose de hasta 30 segundos."
+              ],
+              "demo": true,
+              "zona": "Miraflores",
+              "imagen": "bolivia-76.jpg",
+              "galeria": [
+                "bolivia-77.jpg",
+                "bolivia-33.jpg",
+                "bolivia-75.jpg"
+              ]
+            }
+          ]
+        },
+        {
+          "nombre": "Talleres",
+          "eventos": [
+            {
+              "id": "cosplay-taller",
+              "titulo": "Taller de Accesorios para Cosplay",
+              "fecha": "2027-05-29",
+              "hora": "14:00",
+              "ciudad": "La Paz",
+              "lugar": "Centro",
+              "precioBs": 30,
+              "descripcion": "Aprende a construir un accesorio ligero para tu personaje.",
+              "cronograma": [
+                {
+                  "hora": "14:00",
+                  "actividad": "Ingreso y bienvenida"
+                },
+                {
+                  "hora": "14:30",
+                  "actividad": "Armado y pintura de accesorios"
+                }
+              ],
+              "normas": [
+                "Trae un boceto de tu accesorio y un delantal."
+              ],
+              "demo": true,
+              "zona": "Centro",
+              "imagen": "bolivia-53.jpg",
+              "galeria": [
+                "bolivia-75.jpg",
+                "bolivia-62.jpg",
+                "bolivia-36.jpg"
+              ]
+            }
+          ]
+        },
+        {
+          "nombre": "Fotografía",
+          "eventos": [
+            {
+              "id": "cosplay-fotos",
+              "titulo": "Sesión de Fotos Cosplay",
+              "fecha": "2027-06-19",
+              "hora": "14:00",
+              "ciudad": "La Paz",
+              "lugar": "Costanera",
+              "precioBs": 0,
+              "descripcion": "Encuentro para practicar poses con otros cosplayers.",
+              "cronograma": [
+                {
+                  "hora": "14:00",
+                  "actividad": "Ingreso y bienvenida"
+                },
+                {
+                  "hora": "14:30",
+                  "actividad": "Sesiones de fotos por grupos"
+                }
+              ],
+              "normas": [
+                "Pide permiso antes de fotografiar a otra persona."
+              ],
+              "demo": true,
+              "zona": "Costanera",
+              "imagen": "bolivia-19.jpg",
+              "galeria": [
+                "bolivia-94.jpg",
+                "bolivia-43.jpg",
+                "referencia-112.jpg"
+              ]
             }
           ]
         }

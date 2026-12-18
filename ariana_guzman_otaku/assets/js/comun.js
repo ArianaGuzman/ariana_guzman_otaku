@@ -51,7 +51,6 @@ function quitarDeLista(clave, id) {
     localStorage.setItem(clave, JSON.stringify(nueva));
 }
 
-// Crea la tarjeta de un evento. "carpeta" es la ruta hacia evento.html.
 function crearTarjeta(evento, carpeta) {
     const tarjeta = document.createElement("article");
     tarjeta.className = "card-evento";
@@ -68,5 +67,9 @@ function crearTarjeta(evento, carpeta) {
             </div>
         </div>
     `;
+    if (evento.imagen) {
+        const ruta = carpeta === "pages/" ? "assets/img/" : "../assets/img/";
+        tarjeta.querySelector(".espacio-imagen").innerHTML = `<img src="${ruta}${evento.imagen}" alt="">`;
+    }
     return tarjeta;
 }
