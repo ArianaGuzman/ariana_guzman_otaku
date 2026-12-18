@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Explorar | OtakuMedia Bolivia</title>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo+Black&amp;family=DM+Sans:wght@400;500;600;700&amp;display=swap">
+    <link rel="stylesheet" href="../assets/css/estilos.css">
+    <script src="../assets/js/comun.js" defer></script>
+    <script src="../assets/js/explorar.js" defer></script>
+</head>
+<body class="explorar">
+    <header class="cabecera">
+        <a class="marca" href="../index.html">Otaku<span>Media</span> Bolivia</a>
+        <nav>
+            <a href="../index.html">Inicio</a>
+            <a href="explorar.html" aria-current="page">Explorar</a>
+            <a href="eventos.html">Eventos</a>
+            <a href="agenda.html">Agenda</a>
+            <a href="perfil.html" class="enlace-perfil">Mi perfil</a>
+        </nav>
+    </header>
+    <main>
+        <h1>Explorar</h1>
+        <div class="busqueda">
+            <label for="buscar">Buscar eventos</label>
+            <input id="buscar" type="search" placeholder="Nombre, anime, cosplay, ciudad…">
+        </div>
+        <div class="explorar-distribucion">
+            <form id="filtros" class="panel filtros">
+                <h2>Filtros de búsqueda</h2>
+                <label for="actividad">Tipo de actividad</label>
+                <select id="actividad"><option value="">Todas</option></select>
+                <label for="periodo">Fecha del evento</label>
+                <select id="periodo">
+                    <option value="">Cualquier fecha</option>
+                    <option value="semana">Próximos 7 días</option>
+                    <option value="mes">Este mes</option>
+                    <option value="rango">Rango personalizado</option>
+                </select>
+                <div id="rango-fechas" hidden>
+                    <label for="desde">Desde</label><input id="desde" type="date">
+                    <label for="hasta">Hasta</label><input id="hasta" type="date">
+                </div>
+                <label for="ciudad-filtro">Ciudad</label>
+                <select id="ciudad-filtro"><option value="">Todas</option></select>
+                <label for="zona-filtro">Zona</label>
+                <select id="zona-filtro"><option value="">Todas</option></select>
+                <label for="precio">Precio máximo</label>
+                <input id="precio" type="range" min="0" max="151" step="1" value="151">
+                <p id="monto">Sin límite</p>
+                <button type="submit">Aplicar filtros</button>
+            </form>
+            <section>
+                <div class="panel titular resultados">
+                    <p id="estado" role="status">Cargando eventos…</p>
+                    <label for="orden">Ordenar por</label>
+                    <select id="orden">
+                        <option value="fecha">Más próximos</option>
+                        <option value="precio">Menor precio</option>
+                        <option value="nombre">Nombre</option>
+                    </select>
+                </div>
+                <div class="lista_eventos dos-columnas"></div>
+            </section>
+        </div>
+    </main>
+</body>
+</html>
